@@ -25,6 +25,31 @@ that feels like a game is an alarm you stop trusting at 6am.
 Rarity is derived from **audible traits**, not statistics — see the comment on `rarityFor` in
 `web/src/lib/engine.ts` for why distance-from-mean was measured and rejected.
 
+### Never signal that you have science
+
+"Science-backed" is a negative signal now, and people are right to read it that way: a systematic
+review found 109 ADHD-marketed apps and not one carried evidence of efficacy. Claiming rigour marks
+you as the thing you are claiming not to be.
+
+So the rule is **show the behaviour, never cite the authority**:
+
+| Don't | Do |
+|---|---|
+| "Scientifically proven to reduce grogginess" | "It fades in over eight seconds — being blasted awake feels awful" |
+| "Backed by sleep research" | *(say nothing; just be correct)* |
+| "Rouse is a wellness tool, not a medical device" | *(nothing — see below)* |
+
+Both columns carry the same information. Only one invites suspicion.
+
+**Do not put a medical disclaimer on a marketing page.** A line saying "not a medical device" is only
+needed when the page makes medical-adjacent claims; on a page that makes none it manufactures the
+very suspicion it was meant to deflect — the reader asks why they would have assumed otherwise, and
+starts hunting for the health claim. The medical note lives on `/privacy`.
+
+**Do not link the claims ledger from marketing copy either.** Advertising that you keep one is
+performing honesty, which reads as a defence. `docs/SCIENCE.md` governs every public word; it does it
+silently.
+
 ## Claims
 
 **Every public claim goes through `docs/SCIENCE.md` first.** If you write marketing copy, App Store

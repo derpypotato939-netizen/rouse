@@ -58,22 +58,24 @@ export default function Home() {
           </div>
         </section>
 
+        {/*
+          No medical disclaimer here, and no link to the claims ledger.
+
+          A line saying "not a medical device" is only needed if the page makes medical-adjacent
+          claims. On a page that makes none it manufactures the suspicion it was meant to deflect —
+          the reader thinks "why would I have assumed it was?" and starts looking for the health
+          claim. Same with advertising a claims ledger: performing honesty reads as a defence, and
+          people have learned that "science-backed" usually means "we have nothing".
+
+          The ledger still governs every word above; it just does it silently, from the repo. The
+          medical note lives on /privacy, which is where it belongs legally and where nobody is
+          being sold anything.
+        */}
         <footer className="mt-20 border-t border-[var(--border)] pt-8 text-sm text-[var(--ink-muted)]">
           <p>
-            Rouse is a wellness tool, not a medical device. If you are persistently unable to wake
-            or stay awake, that is worth raising with a doctor.
-          </p>
-          <p className="mt-4">
             Built by Jasper ·{" "}
             <a href="/privacy" className="underline underline-offset-4 hover:text-[var(--accent)]">
               Privacy
-            </a>{" "}
-            ·{" "}
-            <a
-              href="https://github.com/derpypotato939-netizen/rouse/blob/main/docs/SCIENCE.md"
-              className="underline underline-offset-4 hover:text-[var(--accent)]"
-            >
-              What we do and don’t claim
             </a>
           </p>
         </footer>

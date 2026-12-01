@@ -80,8 +80,10 @@ export default function Privacy() {
         <div>
           <h2 className="text-xl text-[var(--ink)]">Not a medical service</h2>
           <p className="mt-2">
-            Rouse is a wellness tool. It does not diagnose or treat any condition, and nothing here
-            is medical advice. Claims made about sleep and habituation are sourced in{" "}
+            Rouse is an alarm clock. It does not diagnose or treat anything, and nothing here is
+            medical advice. If you are persistently unable to wake up or stay awake, that is worth
+            raising with a doctor. What the app does and doesn&rsquo;t claim about sleep is written
+            down in{" "}
             <a
               href="https://github.com/derpypotato939-netizen/rouse/blob/main/docs/SCIENCE.md"
               className="text-[var(--accent-soft)] underline underline-offset-4"
